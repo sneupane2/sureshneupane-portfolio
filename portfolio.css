@@ -1,13 +1,18 @@
 :root {
-  --ink: #1a1a1a;
-  --muted: #5c5c5c;
-  --line: #d8d8d8;
-  --dim: #e8e8e8;
-  --paper: #ffffff;
-  --yogi: #ff944d;
-  --yogi-deep: #ff7a29;
-  --link: #e65c00;
-  --link-hover: #c44d00;
+  --ink: #0a2a4a;
+  --muted: #4a657a;
+  --line: #c8d8e6;
+  --dim: #d6e4f0;
+  --paper: #f5f9fc;
+  --surface: #ffffff;
+  --orange: #f28c33;
+  --orange-deep: #d96b1a;
+  --orange-soft: #ffb347;
+  --blue: #0e4a78;
+  --blue-deep: #062038;
+  --blue-glow: #1a6fa8;
+  --link: #e07820;
+  --link-hover: #c45f12;
   --font: Futura, "Futura PT", "Futura Std", "Century Gothic", Jost,
     "Trebuchet MS", sans-serif;
 }
@@ -64,11 +69,19 @@ img {
   margin-inline: auto;
 }
 
-/* Cover / yogi orange header */
+/* Cover — clownfish orange over anemone blue edge */
 .cover {
-  background: linear-gradient(160deg, var(--yogi) 0%, var(--yogi-deep) 100%);
+  background:
+    linear-gradient(
+      160deg,
+      var(--orange-soft) 0%,
+      var(--orange) 42%,
+      var(--orange-deep) 100%
+    );
   color: #fff;
   padding-bottom: 18px;
+  border-bottom: 5px solid var(--blue-deep);
+  box-shadow: 0 10px 28px rgba(6, 32, 56, 0.28);
 }
 
 .cover-bar {
@@ -89,7 +102,7 @@ img {
 }
 
 .site-name:hover {
-  color: #ffe4cc;
+  color: #fff7e8;
   text-decoration: none;
 }
 
@@ -107,7 +120,7 @@ img {
 }
 
 .site-nav a:hover {
-  color: #ffe4cc;
+  color: #fff7e8;
   text-decoration: underline;
 }
 
@@ -184,6 +197,7 @@ h1 {
 
 h2 {
   margin: 0 0 12px;
+  color: var(--blue-deep);
   font-size: 18px;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -230,7 +244,12 @@ h3 {
   width: 8px;
   min-height: 100%;
   align-self: stretch;
-  background: var(--dim);
+  background: linear-gradient(
+    180deg,
+    var(--blue-glow) 0%,
+    var(--blue) 55%,
+    var(--blue-deep) 100%
+  );
   border-radius: 2px;
 }
 
@@ -309,10 +328,10 @@ h3 {
   overflow: hidden;
   color: inherit;
   text-decoration: none;
-  background: #fff;
-  border: 1px solid #f0c9a0;
+  background: var(--surface);
+  border: 1px solid #b7cfe3;
   border-radius: 6px;
-  box-shadow: 0 4px 10px rgba(232, 93, 4, 0.12);
+  box-shadow: 0 4px 12px rgba(6, 32, 56, 0.1);
   transition:
     transform 0.22s ease,
     box-shadow 0.22s ease,
@@ -323,15 +342,15 @@ h3 {
   color: inherit;
   text-decoration: none;
   transform: translateY(-2px);
-  border-color: var(--yogi);
-  box-shadow: 0 8px 16px rgba(232, 93, 4, 0.18);
+  border-color: var(--orange);
+  box-shadow: 0 8px 18px rgba(14, 74, 120, 0.18);
 }
 
 .course-media {
   position: relative;
   flex: 1 1 auto;
   min-height: 0;
-  background: #fff7f0;
+  background: #eef5fb;
   overflow: hidden;
 }
 
@@ -355,8 +374,8 @@ h3 {
 
 .course-card-static:hover {
   transform: none;
-  border-color: #f0c9a0;
-  box-shadow: 0 4px 10px rgba(232, 93, 4, 0.12);
+  border-color: #b7cfe3;
+  box-shadow: 0 4px 12px rgba(6, 32, 56, 0.1);
 }
 
 .course-card-static:hover .course-media img {
@@ -377,7 +396,7 @@ h3 {
 .course-body {
   flex: 0 0 auto;
   padding: 4px 5px 5px;
-  background: #fff;
+  background: var(--surface);
 }
 
 .course-label {
@@ -403,8 +422,8 @@ h3 {
 
 .semester-list li {
   padding: 1px 5px;
-  background: rgba(230, 92, 0, 0.12);
-  color: var(--link-hover);
+  background: rgba(14, 74, 120, 0.1);
+  color: var(--blue);
   font-size: 8px;
   font-weight: 500;
   letter-spacing: 0;
@@ -412,9 +431,10 @@ h3 {
 }
 
 .site-footer {
-  border-top: 1px solid var(--line);
+  border-top: 0;
   padding: 20px 0 28px;
-  color: var(--muted);
+  background: linear-gradient(180deg, var(--blue) 0%, var(--blue-deep) 100%);
+  color: rgba(255, 255, 255, 0.82);
   font-size: 13px;
 }
 
@@ -477,7 +497,7 @@ h3 {
 
   .split-right {
     padding-top: 24px;
-    border-top: 4px solid var(--dim);
+    border-top: 4px solid var(--blue);
   }
 
   .course-grid {
