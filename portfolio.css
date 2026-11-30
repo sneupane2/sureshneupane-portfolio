@@ -80,8 +80,8 @@ img {
     );
   color: #fff;
   padding-bottom: 18px;
-  border-bottom: 5px solid var(--blue-deep);
-  box-shadow: 0 10px 28px rgba(6, 32, 56, 0.28);
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: none;
 }
 
 .cover-bar {
