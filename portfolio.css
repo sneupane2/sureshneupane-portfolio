@@ -244,12 +244,7 @@ h3 {
   width: 8px;
   min-height: 100%;
   align-self: stretch;
-  background: linear-gradient(
-    180deg,
-    var(--blue-glow) 0%,
-    var(--blue) 55%,
-    var(--blue-deep) 100%
-  );
+  background: #e0e0e0;
   border-radius: 2px;
 }
 
@@ -497,7 +492,7 @@ h3 {
 
   .split-right {
     padding-top: 24px;
-    border-top: 4px solid var(--blue);
+    border-top: 4px solid #e0e0e0;
   }
 
   .course-grid {
