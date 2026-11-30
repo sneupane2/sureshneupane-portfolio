@@ -1,10 +1,10 @@
 :root {
-  --ink: #272727;
-  --muted: #5c5c5c;
-  --line: #d9d9d9;
+  --ink: #222222;
+  --muted: #666666;
+  --line: #dddddd;
   --paper: #ffffff;
-  --accent: #8a1f2b;
-  --header: #2f3a44;
+  --accent: #1a5f8a;
+  --header: #111111;
   --font: "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
 }
 
