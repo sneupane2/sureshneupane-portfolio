@@ -126,8 +126,19 @@ img {
 }
 
 .hero {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 180px 1fr;
+  gap: 28px;
   padding: 56px 0 28px;
   border-bottom: 1px solid var(--line);
+}
+
+.portrait {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border: 1px solid var(--line);
 }
 
 h1 {
@@ -302,7 +313,13 @@ h3 {
   }
 
   .hero {
+    grid-template-columns: 1fr;
     padding-top: 36px;
+  }
+
+  .portrait {
+    width: 140px;
+    height: 140px;
   }
 
   .section {
