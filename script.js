@@ -3,6 +3,8 @@ const grid = document.querySelector("#resource-grid");
 const filters = document.querySelector("#category-filters");
 const search = document.querySelector("#resource-search");
 const emptyState = document.querySelector("#empty-state");
+const navToggle = document.querySelector(".nav-toggle");
+const siteNav = document.querySelector("#site-nav");
 
 let activeCategory = "All";
 
@@ -88,21 +90,16 @@ function renderFilters() {
 
 search.addEventListener("input", renderLinks);
 
-document.addEventListener("keydown", (event) => {
-  const isTyping =
-    document.activeElement.matches("input, textarea") ||
-    document.activeElement.isContentEditable;
+navToggle.addEventListener("click", () => {
+  const open = siteNav.classList.toggle("open");
+  navToggle.setAttribute("aria-expanded", String(open));
+});
 
-  if (event.key === "/" && !isTyping) {
-    event.preventDefault();
-    search.focus();
-  }
-
-  if (event.key === "Escape" && document.activeElement === search) {
-    search.value = "";
-    search.blur();
-    renderLinks();
-  }
+siteNav.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    siteNav.classList.remove("open");
+    navToggle.setAttribute("aria-expanded", "false");
+  });
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
