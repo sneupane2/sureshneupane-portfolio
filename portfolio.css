@@ -304,8 +304,8 @@ h3 {
 .course-card {
   display: flex;
   flex-direction: column;
-  width: 1.35in;
-  height: 1.65in;
+  width: 1.55in;
+  height: 1.85in;
   overflow: hidden;
   color: inherit;
   text-decoration: none;
@@ -385,10 +385,10 @@ h3 {
 }
 
 .course-card h3 {
-  margin: 0 0 2px;
-  font-size: 8px;
+  margin: 0 0 4px;
+  font-size: 11px;
   font-weight: 600;
-  line-height: 1.15;
+  line-height: 1.2;
   color: var(--link);
 }
 
@@ -398,14 +398,14 @@ h3 {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 2px;
+  gap: 3px;
 }
 
 .semester-list li {
-  padding: 0 3px;
+  padding: 1px 5px;
   background: rgba(230, 92, 0, 0.12);
   color: var(--link-hover);
-  font-size: 6px;
+  font-size: 8px;
   font-weight: 500;
   letter-spacing: 0;
   border-radius: 999px;
