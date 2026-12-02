@@ -74,9 +74,9 @@ img {
   background:
     linear-gradient(
       160deg,
-      var(--orange-soft) 0%,
-      var(--orange) 42%,
-      var(--orange-deep) 100%
+      var(--blue-glow) 0%,
+      var(--blue) 45%,
+      var(--blue-deep) 100%
     );
   color: #fff;
   padding-bottom: 18px;
