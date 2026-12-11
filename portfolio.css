@@ -303,16 +303,39 @@ h3 {
   gap: 6px;
 }
 
-/* Teaching cards — tiny image boxes */
+/* Teaching cards — by semester */
 .teaching {
   border-bottom: 0;
+}
+
+.semester-block {
+  margin-top: 22px;
+}
+
+.semester-block:first-of-type {
+  margin-top: 10px;
+}
+
+.semester-heading {
+  margin: 0 0 10px;
+  color: var(--blue-deep);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 6px;
 }
 
 .course-grid {
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 6px;
+  margin-top: 0;
+}
+
+.course-card .course-body h3 {
+  margin-bottom: 0;
 }
 
 .course-card {
