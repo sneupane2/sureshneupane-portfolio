@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Data Visualization handmade logo">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.5  0 0 0 0 0.42  0 0 0 0.06 0" result="tint"/>
+      <feBlend in="SourceGraphic" in2="tint" mode="multiply"/>
+    </filter>
+  </defs>
+
+  <!-- paper -->
+  <rect width="512" height="512" fill="#f4efe6"/>
+  <rect width="512" height="512" fill="#f4efe6" filter="url(#grain)" opacity="0.55"/>
+
+  <!-- hand-drawn axes (slightly wobbly paths) -->
+  <path d="M92 88
+           C94 150 90 210 93 268
+           C95 320 91 372 94 418"
+        fill="none" stroke="#1f3550" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M92 418
+           C150 421 220 416 286 419
+           C340 421 392 417 430 420"
+        fill="none" stroke="#1f3550" stroke-width="5.2" stroke-linecap="round"/>
+
+  <!-- imperfect tick marks -->
+  <g stroke="#1f3550" stroke-width="2.4" stroke-linecap="round" opacity="0.85">
+    <path d="M86 150h14"/>
+    <path d="M85 220h15"/>
+    <path d="M87 290h13"/>
+    <path d="M86 360h14"/>
+    <path d="M160 412v14"/>
+    <path d="M230 413v13"/>
+    <path d="M300 411v15"/>
+    <path d="M370 412v14"/>
+  </g>
+
+  <!-- freehand trend curve -->
+  <path d="M130 360
+           C170 330 195 300 230 270
+           C270 230 305 195 350 155
+           C372 135 390 125 410 118"
+        fill="none" stroke="#6b6f76" stroke-width="3.1" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- uneven handmade dots -->
+  <circle cx="148" cy="348" r="13" fill="#d9782e"/>
+  <circle cx="188" cy="302" r="10" fill="#2f8f86"/>
+  <circle cx="236" cy="268" r="16" fill="#c24b3a"/>
+  <circle cx="278" cy="214" r="11" fill="#e08a3a"/>
+  <circle cx="318" cy="188" r="14" fill="#2a7d9b"/>
+  <circle cx="362" cy="148" r="12" fill="#cf5d2e"/>
+  <circle cx="402" cy="124" r="15" fill="#3aa39a"/>
+
+  <!-- soft irregular edges on a couple dots -->
+  <circle cx="236" cy="268" r="16.8" fill="none" stroke="#a63c2e" stroke-width="1.2" opacity="0.35"/>
+  <circle cx="318" cy="188" r="14.8" fill="none" stroke="#1f5f78" stroke-width="1.1" opacity="0.3"/>
+</svg>
