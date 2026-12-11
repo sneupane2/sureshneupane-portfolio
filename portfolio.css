@@ -381,6 +381,15 @@ h3 {
   border-radius: 4px;
 }
 
+.semester-list a {
+  color: var(--link);
+  font-weight: 600;
+}
+
+.semester-list a:hover {
+  color: var(--link-hover);
+}
+
 .site-footer {
   border-top: 0;
   padding: 20px 0 28px;
