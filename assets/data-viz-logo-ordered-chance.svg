@@ -1,62 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ordered chance Data Viz logo">
-  <rect width="512" height="512" fill="#fffdf8"/>
-  <rect x="26" y="26" width="460" height="460" fill="none" stroke="#1a2a3a" stroke-width="2.2"/>
-  <path d="M 90.00,365.00 L 104.35,361.26 L 118.70,357.09 L 133.04,352.11 L 147.39,346.01 L 161.74,338.57 L 176.09,329.70 L 190.43,319.44 L 204.78,307.93 L 219.13,295.47 L 233.48,282.40 L 247.83,269.13 L 262.17,256.09 L 276.52,243.70 L 290.87,232.30 L 305.22,222.16 L 319.57,213.42 L 333.91,206.11 L 348.26,200.12 L 362.61,195.23 L 376.96,191.12 L 391.30,187.39 L 405.65,183.63 L 420.00,179.40" fill="none" stroke="#1a2a3a" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
-  <path d="M110,345 C175,300 225,245 280,210 C330,180 370,160 410,140" fill="none" stroke="#0f7a72" stroke-width="1.6" opacity="0.3"/>
-  <circle cx="273.80" cy="255.00" r="3.40" fill="#e65c00"/>
-  <circle cx="240.18" cy="267.24" r="6.06" fill="#0b3d5c"/>
-  <circle cx="257.56" cy="238.37" r="7.34" fill="#0f7a72"/>
-  <circle cx="268.03" cy="269.84" r="7.10" fill="#c62828"/>
-  <circle cx="230.44" cy="250.92" r="9.36" fill="#1a567a"/>
-  <circle cx="286.95" cy="238.36" r="5.13" fill="#8b4513"/>
-  <circle cx="248.56" cy="280.86" r="5.05" fill="#e65c00"/>
-  <circle cx="243.32" cy="231.15" r="6.88" fill="#0b3d5c"/>
-  <circle cx="300.93" cy="268.89" r="8.63" fill="#0f7a72"/>
-  <circle cx="216.09" cy="269.65" r="8.74" fill="#c62828"/>
-  <circle cx="271.15" cy="223.72" r="4.38" fill="#1a567a"/>
-  <circle cx="271.04" cy="297.46" r="6.35" fill="#8b4513"/>
-  <circle cx="208.73" cy="230.89" r="6.67" fill="#e65c00"/>
-  <circle cx="307.86" cy="244.71" r="7.61" fill="#0b3d5c"/>
-  <circle cx="225.76" cy="294.63" r="9.78" fill="#0f7a72"/>
-  <circle cx="248.49" cy="202.47" r="4.57" fill="#c62828"/>
-  <circle cx="310.53" cy="294.88" r="5.07" fill="#1a567a"/>
-  <circle cx="193.66" cy="257.36" r="7.43" fill="#8b4513"/>
-  <circle cx="298.94" cy="214.96" r="8.20" fill="#e65c00"/>
-  <circle cx="252.26" cy="325.39" r="8.27" fill="#0b3d5c"/>
-  <circle cx="206.63" cy="202.18" r="5.04" fill="#0f7a72"/>
-  <circle cx="325.59" cy="263.71" r="6.06" fill="#c62828"/>
-  <circle cx="188.18" cy="297.24" r="5.72" fill="#1a567a"/>
-  <circle cx="275.25" cy="178.91" r="8.37" fill="#8b4513"/>
-  <circle cx="299.91" cy="323.71" r="9.63" fill="#e65c00"/>
-  <circle cx="174.56" cy="231.23" r="3.64" fill="#0b3d5c"/>
-  <circle cx="338.64" cy="220.38" r="5.92" fill="#0f7a72"/>
-  <circle cx="215.17" cy="340.46" r="7.42" fill="#c62828"/>
-  <circle cx="223.44" cy="172.72" r="7.34" fill="#1a567a"/>
-  <circle cx="339.08" cy="295.38" r="9.19" fill="#8b4513"/>
-  <circle cx="145.80" cy="280.56" r="5.18" fill="#e65c00"/>
-  <circle cx="315.98" cy="171.58" r="5.28" fill="#0b3d5c"/>
-  <circle cx="273.76" cy="349.82" r="6.69" fill="#0f7a72"/>
-  <circle cx="165.12" cy="191.71" r="8.65" fill="#c62828"/>
-  <circle cx="376.35" cy="246.09" r="8.95" fill="#1a567a"/>
-  <circle cx="172.12" cy="336.05" r="4.17" fill="#8b4513"/>
-  <circle cx="256.58" cy="146.94" r="6.34" fill="#e65c00"/>
-  <circle cx="339.09" cy="338.07" r="6.86" fill="#0b3d5c"/>
-  <circle cx="116.62" cy="243.63" r="7.38" fill="#0f7a72"/>
-  <circle cx="359.62" cy="183.75" r="9.73" fill="#c62828"/>
-  <circle cx="233.21" cy="370.05" r="4.74" fill="#1a567a"/>
-  <circle cx="177.86" cy="145.00" r="4.84" fill="#8b4513"/>
-  <circle cx="395.57" cy="289.24" r="7.35" fill="#e65c00"/>
-  <circle cx="131.72" cy="313.07" r="8.35" fill="#0b3d5c"/>
-  <circle cx="307.18" cy="130.51" r="8.03" fill="#0f7a72"/>
-  <circle cx="313.97" cy="382.54" r="4.93" fill="#c62828"/>
-  <circle cx="112.64" cy="194.36" r="6.17" fill="#1a567a"/>
-  <circle cx="400.84" cy="214.35" r="5.92" fill="#8b4513"/>
-  <circle cx="176.92" cy="377.37" r="8.23" fill="#e65c00"/>
-  <circle cx="219.48" cy="104.71" r="9.72" fill="#0b3d5c"/>
-  <circle cx="389.72" cy="340.88" r="3.87" fill="#0f7a72"/>
-  <circle cx="96.21" cy="273.21" r="5.76" fill="#c62828"/>
-  <text x="256" y="455" text-anchor="middle"
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Ordered chance Data Viz logo using CRAP principles">
+  <rect width="512" height="512" fill="#FFFDF8"/>
+  <!-- Alignment: strong outer frame -->
+  <rect x="28" y="28" width="456" height="456" fill="none" stroke="#0E1C2C" stroke-width="3"/>
+  <!-- Alignment: shared rising path -->
+  <path d="M 130 340 L 250 245 L 375 150" fill="none" stroke="#6B7C8A" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+  <!-- tiny axis ticks for alignment cue -->
+  <g stroke="#0E1C2C" stroke-width="2" stroke-linecap="round" opacity="0.55">
+    <path d="M70 400 H420"/>
+    <path d="M70 400 V120"/>
+    <path d="M70 340 h10"/><path d="M70 280 h10"/><path d="M70 220 h10"/><path d="M70 160 h10"/>
+    <path d="M150 400 v10"/><path d="M230 400 v10"/><path d="M310 400 v10"/><path d="M390 400 v10"/>
+  </g>
+  <!-- Proximity clusters + Contrast in size + Repetition of circles/colors -->
+  <circle cx="130" cy="340" r="22" fill="#E65C00"/>
+  <circle cx="108" cy="318" r="8" fill="#0F7A72"/>
+  <circle cx="152" cy="312" r="7" fill="#0B3D5C"/>
+  <circle cx="118" cy="360" r="6" fill="#0B3D5C"/>
+  <circle cx="158" cy="358" r="9" fill="#0F7A72"/>
+  <circle cx="140" cy="300" r="5" fill="#E65C00"/>
+  <circle cx="250" cy="245" r="24" fill="#0B3D5C"/>
+  <circle cx="228" cy="220" r="8" fill="#E65C00"/>
+  <circle cx="274" cy="218" r="7" fill="#0F7A72"/>
+  <circle cx="222" cy="262" r="6" fill="#0F7A72"/>
+  <circle cx="278" cy="268" r="9" fill="#E65C00"/>
+  <circle cx="250" cy="200" r="5" fill="#0B3D5C"/>
+  <circle cx="250" cy="285" r="6" fill="#E65C00"/>
+  <circle cx="375" cy="150" r="20" fill="#0F7A72"/>
+  <circle cx="352" cy="132" r="7" fill="#E65C00"/>
+  <circle cx="396" cy="128" r="8" fill="#0B3D5C"/>
+  <circle cx="350" cy="168" r="6" fill="#0B3D5C"/>
+  <circle cx="398" cy="172" r="7" fill="#E65C00"/>
+  <circle cx="375" cy="118" r="5" fill="#0F7A72"/>
+  <!-- Proximity: caption close under the visual unit -->
+  <text x="256" y="448" text-anchor="middle"
         font-family="Georgia, 'Times New Roman', Times, serif"
-        font-size="16" font-style="italic" fill="#102033"
-        letter-spacing="2.2">ordered chance</text>
+        font-size="18" font-style="italic" fill="#0E1C2C"
+        letter-spacing="2.4">ordered chance</text>
 </svg>
