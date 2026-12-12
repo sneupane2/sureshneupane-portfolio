@@ -56,7 +56,7 @@
   <circle cx="389.72" cy="340.88" r="3.87" fill="#0f7a72"/>
   <circle cx="96.21" cy="273.21" r="5.76" fill="#c62828"/>
   <text x="256" y="455" text-anchor="middle"
-        font-family="Georgia, 'Times New Roman', Times, serif"
+        font-family="'EB Garamond', Garamond, 'Iowan Old Style', Baskerville, serif"
         font-size="16" font-style="italic" fill="#102033"
         letter-spacing="2.2">ordered chance</text>
 </svg>
