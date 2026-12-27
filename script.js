@@ -1,4 +1,4 @@
-const navToggle = document.querySelector(".nav-toggle");
+cons navToggle = document.querySelector(".nav-toggle");
 const siteNav = document.querySelector("#site-nav");
 
 navToggle.addEventListener("click", () => {
