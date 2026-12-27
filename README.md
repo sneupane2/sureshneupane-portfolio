@@ -1,4 +1,4 @@
-# Suresh Neupane Academic Portal
+# Suresh Neupane's Academic Portal
 
 A lightweight personal portal for courses, research resources, and data science
 tools. The site uses plain HTML, CSS, and JavaScript, so it needs no build step
