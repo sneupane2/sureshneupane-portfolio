@@ -16,7 +16,7 @@ window.PORTAL_LINKS = [
     category: "Courses",
   },
   {
-    title: "R for Data Science",
+    title: "R for data Science",
     description:
       "A practical, free guide to importing, transforming, visualizing, and communicating data with R.",
     url: "https://r4ds.hadley.nz/",
